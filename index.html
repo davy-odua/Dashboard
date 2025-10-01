@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- navigation bar -->
+    <div class="nav-bar">
+        <div class="logo">
+            <h1>Dashboard</h1>
+        </div>
+        <div class="sidebar">
+            <button class="open-btn" id="openBtn" onclick="toggleSidebar ()"><a href="#">☰ Open Menu</a></button>
+        </div>
+    </div>
+    <!-- Main content -->
+    <hr>
+
+    <div class="sidebar-menu">
+        <div class="title">
+            <h1>Menu</h1>
+            <b onclick="toggleSidebar ()">x</b>
+        </div>
+        <hr>
+            <ul>
+                <li><i>🏠</i> Dashboard</li>
+                <li><i>👤</i> Profile</li>
+                <li><i>📊</i> Analytics</li>
+                <li><i>⚙️</i> Settings</li>
+                <li><i>🔒</i> Security</li>
+                <li><i>❓</i> Help</li>
+            </ul>
+    </div>
+
+    <div class="main-content">
+        <div class="row-1">
+            <div class="col-1">
+                <h3>Welcome</h3>
+                <p>This is a demonstration of a sidebar that doesn't overflow on top of other elements. When opened, it pushes the content aside rather than covering it.</p>
+            </div>
+
+            <div class="col-1">
+                <h3>Features</h3>
+                <p>The sidebar is implemented with proper positioning and transitions for a smooth user experience.</p>
+            </div>
+
+            <div class="col-1">
+                <h3>Responsive Design</h3>
+                <p>On smaller screens, the sidebar takes the full width and the content adjusts accordingly.</p>
+            </div>
+
+            <div class="col-1">
+                <h3>How It Works</h3>
+                <p>JavaScript toggles CSS classes that control the sidebar position and content margin.</p>
+            </div>
+        </div>
+        <div class="row-2">
+            <div class="col-2">
+                <h3>No Overflow</h3>
+                <p>The sidebar doesn't overflow on top of content because we're using proper layout techniques.</p>
+            </div>
+
+            <div class="col-2">
+                <h3>Customization</h3>
+                <p>You can easily customize the colors, width, and animation of the sidebar to match your design.</p>
+            </div>
+        </div> 
+    </div>
+    
+
+    <script src="app.js"></script>
+</body>
+</html>
